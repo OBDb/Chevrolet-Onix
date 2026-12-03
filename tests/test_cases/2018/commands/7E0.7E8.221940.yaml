@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221940
+test_cases:
+- expected_values:
+    ONIX_ATF_T_VAR_1: -5
+  response: '7E80462194023'
+- expected_values:
+    ONIX_ATF_T_VAR_1: 78
+  response: '7E80462194076'
