@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2211A1
+test_cases:
+- expected_values:
+    ONIX_RUNTM: 0
+  response: 7E8056211A10000
+- expected_values:
+    ONIX_RUNTM: 1023
+  response: 7E8056211A103FF
+- expected_values:
+    ONIX_RUNTM: 2610
+  response: 7E8056211A10A32

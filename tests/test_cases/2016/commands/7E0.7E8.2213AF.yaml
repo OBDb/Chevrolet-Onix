@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2213AF
+test_cases:
+- expected_values:
+    ONIX_COOLING_FAN_MOTOR_CMD: 0
+  response: 7E8046213AF00
+- expected_values:
+    ONIX_COOLING_FAN_MOTOR_CMD: 43.52941
+  response: 7E8046213AF6F
